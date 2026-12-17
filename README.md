@@ -1,4 +1,4 @@
-# IT Fundamentals Labs
+# IT Fundamentals
 
 Hands-on labs for the basics: networking, Linux administration, Windows Server and Active Directory, and virtualization with common services. Each lab is a guided markdown walkthrough you can finish in one sitting, and each ends with a short write-up so the work becomes portfolio material.
 
